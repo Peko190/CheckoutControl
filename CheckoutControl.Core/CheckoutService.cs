@@ -34,4 +34,5 @@ public class CheckoutService
         decimal discount = _discountService.GetDiscount(promoCode);
         return amount - discount;
     }
+
 }
